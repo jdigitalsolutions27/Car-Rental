@@ -1,0 +1,452 @@
+[
+  {
+    "slug": "toyota-fortuner-2024",
+    "type": "car",
+    "name": "Toyota Fortuner 2024",
+    "pricePerDay": 4200,
+    "pricePerWeek": 26000,
+    "pricePerMonth": 98000,
+    "transmission": "Automatic",
+    "seats": 7,
+    "fuel": "Diesel",
+    "features": ["Push Start", "Reverse Camera", "Bluetooth Audio", "Dual Zone AC"],
+    "images": [
+      "https://images.unsplash.com/photo-1549924231-f129b911e442?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "availability": "Available"
+  },
+  {
+    "slug": "mitsubishi-montero-sport",
+    "type": "car",
+    "name": "Mitsubishi Montero Sport",
+    "pricePerDay": 4000,
+    "pricePerWeek": 24800,
+    "pricePerMonth": 94000,
+    "transmission": "Automatic",
+    "seats": 7,
+    "fuel": "Diesel",
+    "features": ["Cruise Control", "Apple CarPlay", "Rear AC", "Parking Sensors"],
+    "images": [
+      "https://images.unsplash.com/photo-1590362891991-f776e747a588?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "availability": "Available"
+  },
+  {
+    "slug": "toyota-vios-xle",
+    "type": "car",
+    "name": "Toyota Vios XLE",
+    "pricePerDay": 2200,
+    "pricePerWeek": 13600,
+    "pricePerMonth": 51000,
+    "transmission": "Automatic",
+    "seats": 5,
+    "fuel": "Gasoline",
+    "features": ["Fuel Efficient", "Dashcam", "Bluetooth", "USB Charging"],
+    "images": [
+      "https://images.unsplash.com/photo-1606016159991-9f0f3f1a0554?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "availability": "Available"
+  },
+  {
+    "slug": "honda-city-rs",
+    "type": "car",
+    "name": "Honda City RS",
+    "pricePerDay": 2500,
+    "pricePerWeek": 15400,
+    "pricePerMonth": 58000,
+    "transmission": "Automatic",
+    "seats": 5,
+    "fuel": "Gasoline",
+    "features": ["Sport Trim", "Lane Watch", "CarPlay", "Rear Camera"],
+    "images": [
+      "https://images.unsplash.com/photo-1619976215249-7c44f0402f7f?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "availability": "Booked"
+  },
+  {
+    "slug": "toyota-innova-z",
+    "type": "car",
+    "name": "Toyota Innova Z",
+    "pricePerDay": 3000,
+    "pricePerWeek": 18600,
+    "pricePerMonth": 70000,
+    "transmission": "Automatic",
+    "seats": 7,
+    "fuel": "Diesel",
+    "features": ["Family Cabin", "Rear Camera", "Power Door Locks", "Rear AC"],
+    "images": [
+      "https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1609521263047-f8f205293f24?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "availability": "Available"
+  },
+  {
+    "slug": "nissan-navara-pro4x",
+    "type": "car",
+    "name": "Nissan Navara PRO-4X",
+    "pricePerDay": 3800,
+    "pricePerWeek": 23500,
+    "pricePerMonth": 89000,
+    "transmission": "Automatic",
+    "seats": 5,
+    "fuel": "Diesel",
+    "features": ["4x4 Mode", "360 Camera", "Off-road Tires", "Bed Liner"],
+    "images": [
+      "https://images.unsplash.com/photo-1542362567-b07e54358753?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1541348263662-e068662d82af?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1592853598062-8f31f9d14cf6?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "availability": "Available"
+  },
+  {
+    "slug": "ford-ranger-wildtrak",
+    "type": "car",
+    "name": "Ford Ranger Wildtrak",
+    "pricePerDay": 3900,
+    "pricePerWeek": 24100,
+    "pricePerMonth": 91000,
+    "transmission": "Automatic",
+    "seats": 5,
+    "fuel": "Diesel",
+    "features": ["Adaptive Cruise", "Wireless CarPlay", "Leather Seats", "Tow Assist"],
+    "images": [
+      "https://images.unsplash.com/photo-1619767886558-efdc259cde1a?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1533106418989-88406c7cc8ca?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1517524206127-48bbd363f3d7?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "availability": "Booked"
+  },
+  {
+    "slug": "hyundai-stargazer-gls",
+    "type": "car",
+    "name": "Hyundai Stargazer GLS",
+    "pricePerDay": 2800,
+    "pricePerWeek": 17300,
+    "pricePerMonth": 65000,
+    "transmission": "Automatic",
+    "seats": 7,
+    "fuel": "Gasoline",
+    "features": ["Captain Seats", "Lane Assist", "Rear Camera", "USB-C Ports"],
+    "images": [
+      "https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1542282088-fe8426682b8f?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "availability": "Available"
+  },
+  {
+    "slug": "kia-sonet-sx",
+    "type": "car",
+    "name": "Kia Sonet SX",
+    "pricePerDay": 2600,
+    "pricePerWeek": 16100,
+    "pricePerMonth": 60500,
+    "transmission": "Automatic",
+    "seats": 5,
+    "fuel": "Gasoline",
+    "features": ["Sunroof", "Bose Audio", "Rear Sensors", "Keyless Entry"],
+    "images": [
+      "https://images.unsplash.com/photo-1567808291548-fc3ee04dbcf0?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1555353540-64580b51c258?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1584345604476-8ec5f452d1f2?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "availability": "Available"
+  },
+  {
+    "slug": "toyota-raize-turbo",
+    "type": "car",
+    "name": "Toyota Raize Turbo",
+    "pricePerDay": 2400,
+    "pricePerWeek": 14900,
+    "pricePerMonth": 56000,
+    "transmission": "Automatic",
+    "seats": 5,
+    "fuel": "Gasoline",
+    "features": ["Compact SUV", "Push Start", "Camera", "Hill Assist"],
+    "images": [
+      "https://images.unsplash.com/photo-1583121274602-3e2820c69888?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "availability": "Available"
+  },
+  {
+    "slug": "nissan-almera-vl",
+    "type": "car",
+    "name": "Nissan Almera VL",
+    "pricePerDay": 2300,
+    "pricePerWeek": 14200,
+    "pricePerMonth": 53500,
+    "transmission": "Automatic",
+    "seats": 5,
+    "fuel": "Gasoline",
+    "features": ["Turbo Engine", "360 Safety Shield", "CarPlay", "Smart Entry"],
+    "images": [
+      "https://images.unsplash.com/photo-1526726538690-5cbf956ae2fd?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1544636331-e26879cd4d9b?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "availability": "Booked"
+  },
+  {
+    "slug": "suzuki-ertiga-glx",
+    "type": "car",
+    "name": "Suzuki Ertiga GLX",
+    "pricePerDay": 2700,
+    "pricePerWeek": 16700,
+    "pricePerMonth": 62800,
+    "transmission": "Automatic",
+    "seats": 7,
+    "fuel": "Gasoline",
+    "features": ["7-Seater Cabin", "Rear AC", "Economy Mode", "Android Auto"],
+    "images": [
+      "https://images.unsplash.com/photo-1551830820-330a71b99659?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1514316454349-750a7fd3da3a?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "availability": "Available"
+  },
+  {
+    "slug": "honda-click-160",
+    "type": "motorcycle",
+    "name": "Honda Click 160",
+    "pricePerDay": 900,
+    "pricePerWeek": 5500,
+    "pricePerMonth": 20000,
+    "transmission": "Automatic",
+    "seats": 2,
+    "fuel": "Gasoline",
+    "features": ["ABS", "Smart Key", "USB Charger", "LED Lighting"],
+    "images": [
+      "https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1623074031212-3f61d9406df5?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "availability": "Available"
+  },
+  {
+    "slug": "yamaha-aerox-155",
+    "type": "motorcycle",
+    "name": "Yamaha Aerox 155",
+    "pricePerDay": 1000,
+    "pricePerWeek": 6200,
+    "pricePerMonth": 22500,
+    "transmission": "Automatic",
+    "seats": 2,
+    "fuel": "Gasoline",
+    "features": ["Traction Control", "Smart Key", "Sport Suspension", "LED Cluster"],
+    "images": [
+      "https://images.unsplash.com/photo-1531327431456-837da4b1d562?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1558981359-219d6364c9c8?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1622287162716-f311baa1a2b8?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "availability": "Available"
+  },
+  {
+    "slug": "honda-pcx-160",
+    "type": "motorcycle",
+    "name": "Honda PCX 160",
+    "pricePerDay": 1200,
+    "pricePerWeek": 7400,
+    "pricePerMonth": 26800,
+    "transmission": "Automatic",
+    "seats": 2,
+    "fuel": "Gasoline",
+    "features": ["Large Compartment", "ABS", "Smart Key", "Comfort Seat"],
+    "images": [
+      "https://images.unsplash.com/photo-1503377987392-89eeadaca99d?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1614082242765-7c98ca0f3df3?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1558980394-df6c231d8d4f?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "availability": "Booked"
+  },
+  {
+    "slug": "suzuki-burgman-street",
+    "type": "motorcycle",
+    "name": "Suzuki Burgman Street",
+    "pricePerDay": 850,
+    "pricePerWeek": 5200,
+    "pricePerMonth": 18800,
+    "transmission": "Automatic",
+    "seats": 2,
+    "fuel": "Gasoline",
+    "features": ["Comfort Footboard", "Digital Panel", "Economy Engine", "Spacious Storage"],
+    "images": [
+      "https://images.unsplash.com/photo-1622185135505-2d795003994a?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1545060894-97d9d42b6a6f?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1624897174291-1bd715f6fb76?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "availability": "Available"
+  },
+  {
+    "slug": "yamaha-nmax-155",
+    "type": "motorcycle",
+    "name": "Yamaha NMAX 155",
+    "pricePerDay": 1150,
+    "pricePerWeek": 7000,
+    "pricePerMonth": 25500,
+    "transmission": "Automatic",
+    "seats": 2,
+    "fuel": "Gasoline",
+    "features": ["Dual ABS", "Traction Control", "Comfort Ergonomics", "Socket Charger"],
+    "images": [
+      "https://images.unsplash.com/photo-1623752718383-32b70f2f0f20?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1571646750130-4f35e6f695f1?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1509395062183-67c5ad6faff9?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "availability": "Available"
+  },
+  {
+    "slug": "kawasaki-barako-ii",
+    "type": "motorcycle",
+    "name": "Kawasaki Barako II",
+    "pricePerDay": 600,
+    "pricePerWeek": 3700,
+    "pricePerMonth": 13800,
+    "transmission": "Manual",
+    "seats": 2,
+    "fuel": "Gasoline",
+    "features": ["Utility Rack", "Durable Engine", "Low Fuel Consumption", "Strong Torque"],
+    "images": [
+      "https://images.unsplash.com/photo-1520323301449-f66b2b648d5f?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1618588507085-c79565432917?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "availability": "Available"
+  },
+  {
+    "slug": "honda-xrm-125",
+    "type": "motorcycle",
+    "name": "Honda XRM 125",
+    "pricePerDay": 650,
+    "pricePerWeek": 3950,
+    "pricePerMonth": 14700,
+    "transmission": "Manual",
+    "seats": 2,
+    "fuel": "Gasoline",
+    "features": ["Semi-Offroad Tires", "Strong Suspension", "Cargo Ready", "Easy Handling"],
+    "images": [
+      "https://images.unsplash.com/photo-1622185135825-7d91c2b50e9f?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1615172282427-9a57ef2d142e?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "availability": "Booked"
+  },
+  {
+    "slug": "yamaha-mio-gear",
+    "type": "motorcycle",
+    "name": "Yamaha Mio Gear",
+    "pricePerDay": 700,
+    "pricePerWeek": 4300,
+    "pricePerMonth": 16000,
+    "transmission": "Automatic",
+    "seats": 2,
+    "fuel": "Gasoline",
+    "features": ["Wide Tires", "Smart Motor Generator", "Stop & Start", "Large Stepboard"],
+    "images": [
+      "https://images.unsplash.com/photo-1611251526124-2b9ad2fdfd3f?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1511994298241-608e28f14fde?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1516467508483-a7212febe31a?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "availability": "Available"
+  },
+  {
+    "slug": "honda-adv-160",
+    "type": "motorcycle",
+    "name": "Honda ADV 160",
+    "pricePerDay": 1300,
+    "pricePerWeek": 8000,
+    "pricePerMonth": 29000,
+    "transmission": "Automatic",
+    "seats": 2,
+    "fuel": "Gasoline",
+    "features": ["Adventure Styling", "ABS", "Traction Control", "Tall Windshield"],
+    "images": [
+      "https://images.unsplash.com/photo-1611241444282-818f44b6a47e?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1624897174291-1bd715f6fb76?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1615172282427-9a57ef2d142e?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "availability": "Available"
+  },
+  {
+    "slug": "suzuki-gixxer-155",
+    "type": "motorcycle",
+    "name": "Suzuki Gixxer 155",
+    "pricePerDay": 900,
+    "pricePerWeek": 5500,
+    "pricePerMonth": 20000,
+    "transmission": "Manual",
+    "seats": 2,
+    "fuel": "Gasoline",
+    "features": ["Sport Naked", "Oil Cooled", "Single Channel ABS", "LED Headlamp"],
+    "images": [
+      "https://images.unsplash.com/photo-1558980664-10e7170a3ff9?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1621285853634-713b8dd6d8f2?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1519791883288-dc8bd696e667?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "availability": "Available"
+  },
+  {
+    "slug": "kawasaki-klx-150",
+    "type": "motorcycle",
+    "name": "Kawasaki KLX 150",
+    "pricePerDay": 1050,
+    "pricePerWeek": 6400,
+    "pricePerMonth": 23200,
+    "transmission": "Manual",
+    "seats": 2,
+    "fuel": "Gasoline",
+    "features": ["Trail Tires", "Long Travel Suspension", "Disc Brakes", "Lightweight Frame"],
+    "images": [
+      "https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1623074031212-3f61d9406df5?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1558981403-c5f9899a28bc?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "availability": "Booked"
+  },
+  {
+    "slug": "honda-wave-110",
+    "type": "motorcycle",
+    "name": "Honda Wave 110",
+    "pricePerDay": 550,
+    "pricePerWeek": 3400,
+    "pricePerMonth": 12800,
+    "transmission": "Manual",
+    "seats": 2,
+    "fuel": "Gasoline",
+    "features": ["Economy Engine", "Daily Commuter", "Compact Build", "Low Maintenance"],
+    "images": [
+      "https://images.unsplash.com/photo-1615172282427-9a57ef2d142e?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1549194386-df7f4e22dd74?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1511994298241-608e28f14fde?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "availability": "Available"
+  },
+  {
+    "slug": "yamaha-sniper-155r",
+    "type": "motorcycle",
+    "name": "Yamaha Sniper 155R",
+    "pricePerDay": 950,
+    "pricePerWeek": 5850,
+    "pricePerMonth": 21200,
+    "transmission": "Manual",
+    "seats": 2,
+    "fuel": "Gasoline",
+    "features": ["6-Speed", "Sport ECU", "Quick Acceleration", "LED Tail Lamp"],
+    "images": [
+      "https://images.unsplash.com/photo-1558981285-6f0c94958bb6?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1622287162716-f311baa1a2b8?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1558980394-df6c231d8d4f?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "availability": "Available"
+  }
+]

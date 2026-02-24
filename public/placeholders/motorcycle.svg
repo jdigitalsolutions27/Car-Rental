@@ -1,0 +1,23 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="800" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1A1C23"/>
+      <stop offset="1" stop-color="#0E1014"/>
+    </linearGradient>
+    <linearGradient id="line" x1="260" y1="270" x2="980" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7C56A"/>
+      <stop offset="1" stop-color="#A57F3E"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <circle cx="340" cy="530" r="96" fill="#151821" stroke="#2B3243" stroke-width="18"/>
+  <circle cx="860" cy="530" r="96" fill="#151821" stroke="#2B3243" stroke-width="18"/>
+  <path d="M350 450L520 400L650 460H780" stroke="url(#line)" stroke-width="18" stroke-linecap="round"/>
+  <path d="M522 400L592 290H742L672 430" stroke="#E3B85F" stroke-width="16" stroke-linecap="round"/>
+  <path d="M590 290L555 250" stroke="#E3B85F" stroke-width="14" stroke-linecap="round"/>
+  <path d="M742 290L805 248" stroke="#E3B85F" stroke-width="14" stroke-linecap="round"/>
+  <path d="M280 520H220" stroke="#384054" stroke-width="12" stroke-linecap="round"/>
+  <text x="600" y="710" text-anchor="middle" fill="#CCD3E2" font-family="Arial, Helvetica, sans-serif" font-size="44">
+    RoadGo Motorcycle Rental
+  </text>
+</svg>

@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 220 20% 7%;
+  --foreground: 210 20% 98%;
+  --card: 220 17% 11%;
+  --card-foreground: 210 20% 98%;
+  --popover: 220 17% 11%;
+  --popover-foreground: 210 20% 98%;
+  --primary: 40 82% 58%;
+  --primary-foreground: 220 30% 7%;
+  --secondary: 220 13% 19%;
+  --secondary-foreground: 210 20% 98%;
+  --muted: 220 12% 16%;
+  --muted-foreground: 215 16% 72%;
+  --accent: 220 10% 19%;
+  --accent-foreground: 210 20% 98%;
+  --border: 220 11% 24%;
+  --input: 220 11% 24%;
+  --ring: 40 82% 58%;
+  --radius: 1rem;
+}
+
+* {
+  @apply border-border;
+}
+
+body {
+  @apply bg-background text-foreground antialiased;
+  font-family: var(--font-manrope), sans-serif;
+  background-image:
+    linear-gradient(180deg, rgba(15, 17, 23, 0.95), rgba(10, 11, 15, 0.98)),
+    radial-gradient(circle at top left, rgba(255, 216, 128, 0.08), transparent 40%);
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-playfair), serif;
+}
+
+.container-width {
+  @apply mx-auto w-full max-w-7xl px-4 md:px-8;
+}
+
+.glass {
+  @apply border border-white/10 bg-white/5 backdrop-blur-xl;
+}
+
+.section-title {
+  @apply text-3xl font-semibold tracking-tight text-white md:text-4xl;
+}
+
+.section-subtitle {
+  @apply mt-3 max-w-2xl text-sm text-zinc-300 md:text-base;
+}
+
+.brand-shine {
+  background: linear-gradient(105deg, #e8edf5 20%, #f7c56a 40%, #e8edf5 60%);
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: brandShine 4.2s linear infinite;
+}
+
+@keyframes brandShine {
+  0% {
+    background-position: 220% center;
+  }
+  100% {
+    background-position: -20% center;
+  }
+}
